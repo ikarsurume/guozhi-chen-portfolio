@@ -115,7 +115,7 @@ export default function Home() {
             <p><span>location</span> Auckland, New Zealand</p>
             <p><span>focus</span> Systems · Networks · IT Operations</p>
             <p><span>education</span> PGDip Computing · BIT</p>
-            <p><span>languages</span> EN · 日本語 N1 · 中文 · 粤语</p>
+            <p><span>languages</span> English · Japanese (JLPT N1) · Mandarin · Cantonese</p>
             <p><span>availability</span> Immediate · Full-time</p>
             <div className="console-rule" />
             <p className="console-ready">
