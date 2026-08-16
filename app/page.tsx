@@ -229,6 +229,15 @@ export default function Home() {
               <h3>{activeProject.title}</h3>
               <p>{activeProject.summary}</p>
               <p>{activeProject.outcome}</p>
+              {activeProject.links?.length ? (
+                <div className="project-links" aria-label={`${activeProject.title} links`}>
+                  {activeProject.links.map((link) => (
+                    <a key={link.url} href={link.url} target="_blank" rel="noreferrer">
+                      {link.label} <span aria-hidden="true">↗</span>
+                    </a>
+                  ))}
+                </div>
+              ) : null}
               <div className="tag-row">
                 {activeProject.skills.map((skill) => <span key={skill}>{skill}</span>)}
               </div>

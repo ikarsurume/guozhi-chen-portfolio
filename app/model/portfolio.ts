@@ -9,6 +9,7 @@ export type Project = {
   outcome: string;
   evidence: string;
   skills: string[];
+  links?: { label: string; url: string }[];
 };
 
 export type Role = {
@@ -34,8 +35,24 @@ export type PortfolioData = {
 };
 
 export const portfolioData: PortfolioData = {
-  updatedAt: "2026-08-13",
+  updatedAt: "2026-08-16",
   projects: [
+    {
+      id: "caring-caller-demo",
+      title: "Caring Caller Demo PWA",
+      category: "web",
+      label: "React · TypeScript · PWA",
+      summary:
+        "Built a standalone no-login demonstration PWA with responsive role-based workflows, fictional browser-local data, and resettable state for safe public review.",
+      outcome:
+        "Separated demo behaviour behind a service boundary, corrected TypeScript build issues, added repeatable type-check and production-build verification, and published the result as a live static PWA.",
+      evidence: "Independent project · Live demo and public source available",
+      skills: ["React", "TypeScript", "PWA", "React Native Web", "Debugging", "Testing", "AsyncStorage"],
+      links: [
+        { label: "Open live demo", url: "https://caring-caller-demo.vercel.app" },
+        { label: "View source", url: "https://github.com/ikarsurume/CCapp-demo" },
+      ],
+    },
     {
       id: "iot-monitoring",
       title: "IoT environmental monitoring",
