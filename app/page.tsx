@@ -116,7 +116,7 @@ export default function Home() {
             <p><span>focus</span> Systems · Networks · IT Operations</p>
             <p><span>education</span> PGDip Computing · BIT</p>
             <p><span>languages</span> English · Japanese (JLPT N1) · Mandarin · Cantonese</p>
-            <p><span>availability</span> Immediate · Full-time</p>
+            <p><span>availability</span> Full-time · Start date by arrangement</p>
             <div className="console-rule" />
             <p className="console-ready">
               <span className={`sync-indicator ${syncState}`} aria-hidden="true" />
