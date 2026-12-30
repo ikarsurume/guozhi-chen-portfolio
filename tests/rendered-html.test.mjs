@@ -20,8 +20,14 @@ test("server-renders the completed portfolio", async () => {
   assert.match(response.headers.get("content-type") ?? "", /^text\/html\b/i);
 
   const html = await response.text();
-  assert.match(html, /Guozhi.*Sam.*Chen.*Systems &amp; Technical Support/i);
-  assert.match(html, /Systems ready\./i);
+  assert.match(html, /Guozhi.*Sam.*Chen.*IT Support.*Website Maintenance.*Business Operations/i);
+  assert.match(html, /IT support\./i);
+  assert.match(html, /Full-time · Start date by arrangement/i);
+  assert.match(html, /Forklift Driver \/ Storeperson/i);
+  assert.match(html, /Caring Caller volunteer/i);
+  assert.match(html, /Personal portfolio website/i);
+  assert.match(html, /TripleTalk multilingual learning prototype/i);
+  assert.doesNotMatch(html, /Immediate · Full-time|33GO responsive web interface|Lucror Foreign Exchange/i);
   assert.match(html, /Projects with systems behind them\./i);
   assert.match(html, /Responsive.*MVVM.*SPA.*AJAX/is);
   assert.match(html, /Postgraduate Diploma in Computing/i);

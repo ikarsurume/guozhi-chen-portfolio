@@ -10,11 +10,11 @@ const filters: { id: ProjectFilter; label: string }[] = [
 ];
 
 const targetRoles = [
-  "System Support Specialist",
-  "Network Support Engineer",
+  "IT Support Technician",
+  "Website Maintenance",
+  "E-commerce Support",
   "IT Operations Specialist",
-  "Technical Support Engineer",
-  "Junior System Administrator",
+  "Junior Systems & Network Support",
 ];
 
 const capabilities = [
@@ -26,15 +26,15 @@ const capabilities = [
   },
   {
     number: "02",
-    title: "Understand infrastructure",
-    text: "Apply postgraduate foundations in networks, wireless communications, cloud, cyber security, and connected devices.",
-    skills: ["Networks", "Cloud", "Cyber security", "IoT", "REST / HTTP / JSON"],
+    title: "Maintain websites",
+    text: "Build and maintain responsive sites, organise content, and apply page metadata and reliable data loading.",
+    skills: ["Website maintenance", "Responsive web", "HTML / CSS", "React", "REST / HTTP / JSON"],
   },
   {
     number: "03",
     title: "Improve operations",
-    text: "Connect reliable records, clear processes, and practical communication across technical and operational teams.",
-    skills: ["Process improvement", "Excel", "Inventory systems", "Quality control", "Coordination"],
+    text: "Connect accurate stock records, clear processes, order support, and practical communication across teams.",
+    skills: ["Excel inventory tracking", "Stocktakes", "Order support", "Inbound checks", "Coordination"],
   },
 ];
 
@@ -56,7 +56,7 @@ export default function Home() {
           <span className="brand-mark">GC</span>
           <span>
             <strong>Guozhi “Sam” Chen</strong>
-            <small>Systems & Technical Support</small>
+            <small>IT · Web · Business Operations</small>
           </span>
         </a>
         <nav aria-label="Primary navigation">
@@ -83,12 +83,12 @@ export default function Home() {
           </div>
           <p className="eyebrow">People supported · Systems understood · Work improved</p>
           <h1 id="hero-title">
-            Systems ready.
-            <span>People supported.</span>
+            IT support.
+            <span>Web & operations.</span>
           </h1>
           <p className="hero-intro">
-            I’m Guozhi “Sam” Chen, a multilingual systems and technical support professional
-            who brings together user support, practical IT foundations, and real operational experience.
+            I’m Guozhi “Sam” Chen. I bring together practical POS technical support,
+            business website maintenance, multilingual communication, and inventory operations.
           </p>
           <div className="hero-actions">
             <a className="button button-primary" href="#projects">
@@ -113,7 +113,7 @@ export default function Home() {
           </div>
           <div className="console-content">
             <p><span>location</span> Auckland, New Zealand</p>
-            <p><span>focus</span> Systems · Networks · IT Operations</p>
+            <p><span>focus</span> IT Support · Websites · Operations</p>
             <p><span>education</span> PGDip Computing · BIT</p>
             <p><span>languages</span> English · Japanese (JLPT N1) · Mandarin · Cantonese</p>
             <p><span>availability</span> Full-time · Start date by arrangement</p>
@@ -142,13 +142,13 @@ export default function Home() {
           </div>
           <div className="profile-copy">
             <p>
-              My background spans POS support, customer-specific interface setup, website maintenance,
-              responsive web work, accurate operational records, inventory control, and cross-team coordination.
+              My background spans POS troubleshooting, customer-specific interface setup, business website maintenance,
+              responsive web work, Excel stock tracking, and order support.
               That mix helps me troubleshoot with context instead of treating technology as an isolated box.
             </p>
             <p>
-              At Unitec, I extended that experience through Level 8 study in mobile and wireless communications,
-              cloud, cyber security, IoT, data science, machine learning, business intelligence, and IT project management.
+              I’m interested in IT support, website maintenance and e-commerce support, and remain open to systems and IT operations roles.
+              My Level 8 computing study covers networks, cloud, cyber security, IoT, data science, business intelligence and project management.
             </p>
             <div className="language-row" aria-label="Languages">
               <span>English</span><span>Japanese · N1</span><span>Mandarin</span><span>Cantonese</span>
@@ -310,8 +310,8 @@ export default function Home() {
         <p className="eyebrow">Auckland · New Zealand</p>
         <h2>Need someone who can keep systems and work moving?</h2>
         <p>
-          I’m ready to contribute in systems support, network support, IT operations,
-          technical support, or junior systems administration.
+          I’m open to IT support, website maintenance, e-commerce support, business operations
+          and junior systems or network support roles.
         </p>
         <div className="contact-actions">
           <a href="mailto:gchen.sam@gmail.com">Email me <span aria-hidden="true">↗</span></a>
@@ -323,7 +323,7 @@ export default function Home() {
 
       <footer>
         <p>Guozhi “Sam” Chen</p>
-        <p>Systems · Networks · IT Operations · Multilingual Support</p>
+        <p>IT Support · Website Maintenance · Business Operations · Multilingual Support</p>
         <a href="#top" aria-label="Back to top">↑</a>
       </footer>
     </main>

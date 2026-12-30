@@ -18,9 +18,9 @@ export async function generateMetadata(): Promise<Metadata> {
   const host = requestHeaders.get("x-forwarded-host") ?? requestHeaders.get("host") ?? "localhost:3000";
   const protocol = requestHeaders.get("x-forwarded-proto") ?? (host.startsWith("localhost") ? "http" : "https");
   const origin = `${protocol}://${host}`;
-  const title = "Guozhi “Sam” Chen — Systems & Technical Support";
+  const title = "Guozhi “Sam” Chen — IT Support · Website Maintenance · Business Operations";
   const description =
-    "Auckland-based systems and technical support professional with experience across IT operations, networks, cloud, IoT, user support, and process improvement.";
+    "Auckland-based IT professional with practical POS technical support, business website maintenance, responsive web projects, Excel inventory tracking and multilingual customer support.";
 
   return {
     title,
